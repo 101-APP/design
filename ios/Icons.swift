@@ -317,6 +317,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeWarning = "icon-monochrome-warning"
     case monochromeWarningCircleFill = "icon-monochrome-warning-circle-fill"
     case monochromeWarningFill = "icon-monochrome-warning-fill"
+    case monochromeWebhook = "icon-monochrome-webhook"
     case monochromeWeek = "icon-monochrome-week"
     case monochromeWiki = "icon-monochrome-wiki"
     case monochromeWorld = "icon-monochrome-world"
