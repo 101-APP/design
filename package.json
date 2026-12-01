@@ -6,6 +6,6 @@
   "type": "module",
   "scripts": {
     "check:release": "node scripts/publish-design-tokens-package.mjs --dry-run",
-    "release:design-tokens": "node scripts/publish-design-tokens-package.mjs"
+    "pack:design-tokens": "node scripts/publish-design-tokens-package.mjs --pack-destination=dist/npm"
   }
 }

@@ -10,9 +10,8 @@ const execFileAsync = promisify(execFile);
 
 const ROOT_DIR = process.cwd();
 const PACKAGE_NAME = "@101app/design-tokens-web";
-const PACKAGE_SCOPE = "@101app";
+const PACKAGE_REPOSITORY_URL = "git+https://github.com/101-APP/design.git";
 const DEFAULT_DEVELOPMENT_VERSION = "0.0.0-development";
-const DEFAULT_REGISTRY_URL = "https://registry.npmjs.org";
 
 const RELEASE_PATHS = [
   "web/tokens.css",
@@ -20,6 +19,11 @@ const RELEASE_PATHS = [
 ];
 
 const isDryRun = process.argv.includes("--dry-run");
+const PACK_DESTINATION_FLAG = "--pack-destination=";
+const packDestination = process.argv
+  .find((argument) => argument.startsWith(PACK_DESTINATION_FLAG))
+  ?.slice(PACK_DESTINATION_FLAG.length)
+  .trim();
 
 const parseSemver = (version) => {
   const match = String(version || "").match(
@@ -71,18 +75,6 @@ const getPackageVersion = () => {
   }
 
   throw new Error("Missing package version. Set DESIGN_TOKENS_PACKAGE_VERSION or run from a semver GitHub tag.");
-};
-
-const getRegistryUrl = () => {
-  return (process.env.DESIGN_TOKENS_PACKAGE_REGISTRY?.trim() || DEFAULT_REGISTRY_URL).replace(/\/$/, "");
-};
-
-const getAuthToken = () => {
-  const token = process.env.NODE_AUTH_TOKEN?.trim() || process.env.NPM_TOKEN?.trim();
-  if (!token) {
-    throw new Error("Missing npm auth token. Set NODE_AUTH_TOKEN or NPM_TOKEN.");
-  }
-  return token;
 };
 
 const resolveSourceCommit = async () => {
@@ -154,6 +146,10 @@ const createPackageMetadata = (version, sourceCommit) => {
     private: false,
     description: "101 web design tokens and generated SVG icons.",
     type: "module",
+    repository: {
+      type: "git",
+      url: PACKAGE_REPOSITORY_URL,
+    },
     style: "tokens.css",
     exports: {
       "./tokens.css": "./tokens.css",
@@ -177,16 +173,6 @@ const writePackageFiles = async (packageDir, packageVersion, sourceCommit) => {
   );
 };
 
-const writeNpmConfig = async (packageDir, registryUrl, authToken) => {
-  const registryHostPath = registryUrl.replace(/^https?:\/\//, "");
-  const npmConfigPath = path.join(packageDir, ".npmrc");
-  const npmConfig = [
-    `${PACKAGE_SCOPE}:registry=${registryUrl}/`,
-    `//${registryHostPath}/:_authToken=${authToken}`,
-  ].join("\n");
-  await writeFile(npmConfigPath, `${npmConfig}\n`, "utf8");
-};
-
 const npmEnvFor = (tempRoot) => ({
   ...process.env,
   NPM_CONFIG_CACHE: path.join(tempRoot, "npm-cache"),
@@ -200,15 +186,16 @@ const runNpmPackDryRun = async (packageDir, npmEnv) => {
   process.stdout.write(stdout);
 };
 
-const publishPackage = async (packageDir, registryUrl, npmEnv) => {
-  await execFileAsync(
-    "npm",
-    ["publish", "--access", "public", "--registry", `${registryUrl}/`, "--userconfig", path.join(packageDir, ".npmrc")],
-    {
-      cwd: packageDir,
-      env: npmEnv,
-    },
-  );
+// Публикация выполняется отдельным заданием workflow через trusted publishing npm:
+// здесь только собирается проверенный архив пакета без учётных данных.
+const packPackage = async (packageDir, destinationDir, npmEnv) => {
+  await mkdir(destinationDir, { recursive: true });
+  const { stdout } = await execFileAsync("npm", ["pack", "--json", "--pack-destination", destinationDir], {
+    cwd: packageDir,
+    env: npmEnv,
+  });
+  const [packResult] = JSON.parse(stdout);
+  return path.join(destinationDir, packResult.filename);
 };
 
 const run = async () => {
@@ -237,11 +224,13 @@ const run = async () => {
       return;
     }
 
-    const registryUrl = getRegistryUrl();
-    await writeNpmConfig(packageDir, registryUrl, getAuthToken());
-    await publishPackage(packageDir, registryUrl, npmEnv);
-    console.log(`[publish:design-tokens-web] registry: ${registryUrl}/`);
-    console.log("[publish:design-tokens-web] complete");
+    if (!packDestination) {
+      throw new Error(`Missing ${PACK_DESTINATION_FLAG}<dir>. Publishing runs in the publish-npm workflow job.`);
+    }
+
+    const tarballPath = await packPackage(packageDir, path.resolve(ROOT_DIR, packDestination), npmEnv);
+    console.log(`[publish:design-tokens-web] tarball: ${tarballPath}`);
+    console.log("[publish:design-tokens-web] pack complete");
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     console.error(`[publish:design-tokens-web] failed: ${message}`);
