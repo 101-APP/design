@@ -4,3 +4,4 @@ DESIGN_TOKENS_WORKFLOW.local.md
 .gradle/
 build/
 **/build/
+dist/

@@ -13,7 +13,7 @@ on:
       - Package.swift
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: design-tokens-release
@@ -22,9 +22,11 @@ concurrency:
 jobs:
   release:
     if: github.ref == 'refs/heads/main'
-    name: Release all platforms and publish @101app/design-tokens-web
+    name: Release all platforms and pack @101app/design-tokens-web
     runs-on: [self-hosted, Linux, X64, design-build]
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -124,22 +126,27 @@ jobs:
           DESIGN_TOKENS_PACKAGE_VERSION: ${{ env.VERSION }}
         run: gradle :android:publishToMavenLocal --no-daemon
 
-      - name: Validate npm token
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          if [ -z "$NODE_AUTH_TOKEN" ]; then
-            echo "Missing GitHub Actions secret: NPM_TOKEN"
-            exit 1
-          fi
-          npm whoami --registry "https://registry.npmjs.org"
-
       - name: Check web npm version
         run: |
           if npm view "@101app/design-tokens-web@$VERSION" version --registry "https://registry.npmjs.org" >/dev/null 2>&1; then
             echo "npm package version already exists: @101app/design-tokens-web@$VERSION"
             exit 1
           fi
+
+      - name: Pack web npm package
+        env:
+          DESIGN_TOKENS_PACKAGE_VERSION: ${{ env.VERSION }}
+        run: |
+          rm -rf dist/npm
+          npm run pack:design-tokens
+
+      - name: Upload web npm package
+        uses: actions/upload-artifact@v5
+        with:
+          name: design-tokens-web-npm
+          path: dist/npm/*.tgz
+          if-no-files-found: error
+          retention-days: 7
 
       - name: Create Git tag for iOS and Android
         run: |
@@ -148,8 +155,37 @@ jobs:
           git tag "$VERSION"
           git push origin "$VERSION"
 
+  # npm trusted publishing принимает OIDC только от облачных исполнителей GitHub,
+  # поэтому это задание лишь публикует готовый архив: без checkout, сборки и токена.
+  # Для публичного репозитория облачный исполнитель GitHub бесплатен.
+  publish-npm:
+    needs: release
+    name: Publish @101app/design-tokens-web to npm
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+
+      - name: Check npm supports trusted publishing
+        run: |
+          NPM_VERSION="$(npm --version)"
+          echo "npm $NPM_VERSION"
+          if [ "$(printf '%s\n' 11.5.1 "$NPM_VERSION" | sort -V | head -n 1)" != "11.5.1" ]; then
+            echo "npm 11.5.1 or newer is required for trusted publishing"
+            exit 1
+          fi
+
+      - name: Download web npm package
+        uses: actions/download-artifact@v5
+        with:
+          name: design-tokens-web-npm
+          path: npm-package
+
       - name: Publish web npm package
-        env:
-          DESIGN_TOKENS_PACKAGE_VERSION: ${{ env.VERSION }}
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm run release:design-tokens
+        run: npm publish npm-package/*.tgz --access public --registry "https://registry.npmjs.org/"
