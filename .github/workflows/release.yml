@@ -188,4 +188,6 @@ jobs:
           path: npm-package
 
       - name: Publish web npm package
-        run: npm publish npm-package/*.tgz --access public --registry "https://registry.npmjs.org/"
+        # Префикс ./ обязателен: без него npm принимает путь вида dir/file.tgz
+        # за сокращённый адрес репозитория GitHub и пытается клонировать его.
+        run: npm publish ./npm-package/*.tgz --access public --registry "https://registry.npmjs.org/"
