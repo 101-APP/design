@@ -307,6 +307,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeVideoOn = "icon-monochrome-video-on"
     case monochromeVideoOnFill = "icon-monochrome-video-on-fill"
     case monochromeVideoOnTrimmed = "icon-monochrome-video-on-trimmed"
+    case monochromeVideoOnTrimmedFill = "icon-monochrome-video-on-trimmed-fill"
     case monochromeVk = "icon-monochrome-vk"
     case monochromeVoice = "icon-monochrome-voice"
     case monochromeVoiceChat = "icon-monochrome-voice-chat"
