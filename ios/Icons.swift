@@ -287,6 +287,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeTransactionTransferFill = "icon-monochrome-transaction-transfer-fill"
     case monochromeTransactionTransferHierarchical = "icon-monochrome-transaction-transfer-hierarchical"
     case monochromeTranscribe = "icon-monochrome-transcribe"
+    case monochromeTranslate = "icon-monochrome-translate"
     case monochromeTriangleCollapsed = "icon-monochrome-triangle-collapsed"
     case monochromeTriangleExpanded = "icon-monochrome-triangle-expanded"
     case monochromeUndo = "icon-monochrome-undo"
