@@ -3,12 +3,16 @@
 :root {
   --border-radius-button: 8px;
   --border-radius-card: 16px;
+  --border-radius-chat-bubble-joined: 8px;
+  --border-radius-chat-bubble: 18px;
+  --border-radius-chat-media: 26px;
   --border-radius-input: 8px;
   --border-radius-layout: 12px;
   --border-radius-pill: 999px;
   --border-width-default: 1px;
   --border-width-hairline: 0.5px;
   --border-width-strong: 2px;
+  --motion-duration-chat-highlight: 1600ms;
   --motion-duration-default: 240ms;
   --motion-duration-fast: 160ms;
   --motion-duration-slow: 320ms;
@@ -23,6 +27,24 @@
   --size-button-small: 24px;
   --size-card-height: 106px;
   --size-card-width: 640px;
+  --size-chat-avatar-compact: 20px;
+  --size-chat-avatar-header: 28px;
+  --size-chat-avatar-list: 40px;
+  --size-chat-avatar-message: 24px;
+  --size-chat-composer-large: 48px;
+  --size-chat-composer-touch: 44px;
+  --size-chat-composer: 32px;
+  --size-chat-header-mobile: 56px;
+  --size-chat-header: 64px;
+  --size-chat-level-icon: 28px;
+  --size-chat-list-row: 68px;
+  --size-chat-media-max: 192px;
+  --size-chat-media-single-max: 384px;
+  --size-chat-online-dot-small: 10px;
+  --size-chat-online-dot: 12px;
+  --size-chat-reaction: 24px;
+  --size-chat-status-icon: 16px;
+  --size-chat-unread-badge: 16px;
   --size-field-large: 40px;
   --size-icon-default: 20px;
   --size-icon-large: 24px;
@@ -38,6 +60,15 @@
   --spacing-20: 20px;
   --spacing-24: 24px;
   --spacing-32: 32px;
+  --spacing-chat-bubble-block: 8px;
+  --spacing-chat-bubble-inline: 10px;
+  --spacing-chat-composer-inline: 10px;
+  --spacing-chat-date-block: 4px;
+  --spacing-chat-date-inline: 10px;
+  --spacing-chat-list-divider-inset: 56px;
+  --spacing-chat-message-gap: 12px;
+  --spacing-chat-reaction-gap: 6px;
+  --spacing-chat-reply-indent: 8px;
   --spacing-list-gap: 12px;
 }
 
@@ -91,6 +122,30 @@
   --color-text-secondary: #6C6C70;
   --color-text-tertiary: #BBBBC1;
   --color-toast: #000000CC;
+  --color-chat-background: var(--color-surface-0);
+  --color-chat-text: var(--color-text-primary);
+  --color-chat-meta: var(--color-text-secondary);
+  --color-chat-online: var(--color-status-success);
+  --color-chat-list-divider: var(--color-border-secondary);
+  --color-chat-search-match: var(--color-highlight-text);
+  --color-chat-media-overlay: #0E0E0F9E;
+  --color-chat-bubble-outgoing: var(--color-surface-3);
+  --color-chat-bubble-incoming: var(--color-surface-1);
+  --color-chat-bubble-stroke: var(--color-shadow-stroke-light);
+  --color-chat-status-read: var(--color-status-success);
+  --color-chat-status-sent: var(--color-text-secondary);
+  --color-chat-status-failed: var(--color-status-error);
+  --color-chat-unread-fill: var(--color-accent-default);
+  --color-chat-unread-label: var(--color-on-accent-primary);
+  --color-chat-date-fill: #FFFFFF80;
+  --color-chat-reaction-fill: var(--color-text-primary);
+  --color-chat-reaction-label: var(--color-surface-1);
+  --color-chat-level-warning-fill: #F3E8D7;
+  --color-chat-level-warning-icon: var(--color-status-warning);
+  --color-chat-level-info-fill: #D6E9FA;
+  --color-chat-level-info-icon: var(--color-accent-blue);
+  --color-chat-level-error-fill: #F9E3E1;
+  --color-chat-level-error-icon: var(--color-status-error);
 }
 
 :root[data-theme="dark"] {
@@ -142,6 +197,30 @@
   --color-text-secondary: #9F9FA5;
   --color-text-tertiary: #5A5A5F;
   --color-toast: #000000CC;
+  --color-chat-background: var(--color-surface-0);
+  --color-chat-text: var(--color-text-primary);
+  --color-chat-meta: var(--color-text-secondary);
+  --color-chat-online: var(--color-status-success);
+  --color-chat-list-divider: var(--color-border-secondary);
+  --color-chat-search-match: var(--color-highlight-text);
+  --color-chat-media-overlay: #0E0E0F9E;
+  --color-chat-bubble-outgoing: var(--color-surface-3);
+  --color-chat-bubble-incoming: var(--color-surface-1);
+  --color-chat-bubble-stroke: var(--color-shadow-stroke-light);
+  --color-chat-status-read: var(--color-status-success);
+  --color-chat-status-sent: var(--color-text-secondary);
+  --color-chat-status-failed: var(--color-status-error);
+  --color-chat-unread-fill: var(--color-accent-default);
+  --color-chat-unread-label: var(--color-on-accent-primary);
+  --color-chat-date-fill: #32323280;
+  --color-chat-reaction-fill: var(--color-text-primary);
+  --color-chat-reaction-label: var(--color-surface-1);
+  --color-chat-level-warning-fill: #362A17;
+  --color-chat-level-warning-icon: var(--color-status-warning);
+  --color-chat-level-info-fill: #162A39;
+  --color-chat-level-info-icon: var(--color-accent-blue);
+  --color-chat-level-error-fill: #382221;
+  --color-chat-level-error-icon: var(--color-status-error);
 }
 
 .text-body-medium,

@@ -9,6 +9,30 @@ public enum Colors: String, CaseIterable, Equatable {
     case amountPositive = "color-amount-positive"
     case borderPrimary = "color-border-primary"
     case borderSecondary = "color-border-secondary"
+    case chatBackground = "color-chat-background"
+    case chatBubbleIncoming = "color-chat-bubble-incoming"
+    case chatBubbleOutgoing = "color-chat-bubble-outgoing"
+    case chatBubbleStroke = "color-chat-bubble-stroke"
+    case chatDateFill = "color-chat-date-fill"
+    case chatLevelErrorFill = "color-chat-level-error-fill"
+    case chatLevelErrorIcon = "color-chat-level-error-icon"
+    case chatLevelInfoFill = "color-chat-level-info-fill"
+    case chatLevelInfoIcon = "color-chat-level-info-icon"
+    case chatLevelWarningFill = "color-chat-level-warning-fill"
+    case chatLevelWarningIcon = "color-chat-level-warning-icon"
+    case chatListDivider = "color-chat-list-divider"
+    case chatMediaOverlay = "color-chat-media-overlay"
+    case chatMeta = "color-chat-meta"
+    case chatOnline = "color-chat-online"
+    case chatReactionFill = "color-chat-reaction-fill"
+    case chatReactionLabel = "color-chat-reaction-label"
+    case chatSearchMatch = "color-chat-search-match"
+    case chatStatusFailed = "color-chat-status-failed"
+    case chatStatusRead = "color-chat-status-read"
+    case chatStatusSent = "color-chat-status-sent"
+    case chatText = "color-chat-text"
+    case chatUnreadFill = "color-chat-unread-fill"
+    case chatUnreadLabel = "color-chat-unread-label"
     case eventAgentFee = "color-event-agent-fee"
     case eventDividends = "color-event-dividends"
     case eventEstimate = "color-event-estimate"
@@ -70,6 +94,54 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#E8E8E8", dark: "#343438")
         case .borderSecondary:
             return Self.dynamicColor(light: "#E8E8E8", dark: "#202022")
+        case .chatBackground:
+            return Self.dynamicColor(light: "#EFEFEF", dark: "#101010")
+        case .chatBubbleIncoming:
+            return Self.dynamicColor(light: "#F9F9F9", dark: "#191919")
+        case .chatBubbleOutgoing:
+            return Self.dynamicColor(light: "#FFFFFF", dark: "#323232")
+        case .chatBubbleStroke:
+            return Self.dynamicColor(light: "#0000000D", dark: "#FFFFFF05")
+        case .chatDateFill:
+            return Self.dynamicColor(light: "#FFFFFF80", dark: "#32323280")
+        case .chatLevelErrorFill:
+            return Self.dynamicColor(light: "#F9E3E1", dark: "#382221")
+        case .chatLevelErrorIcon:
+            return Self.dynamicColor(light: "#F75951", dark: "#F75951")
+        case .chatLevelInfoFill:
+            return Self.dynamicColor(light: "#D6E9FA", dark: "#162A39")
+        case .chatLevelInfoIcon:
+            return Self.dynamicColor(light: "#0088FF", dark: "#0091FF")
+        case .chatLevelWarningFill:
+            return Self.dynamicColor(light: "#F3E8D7", dark: "#362A17")
+        case .chatLevelWarningIcon:
+            return Self.dynamicColor(light: "#CC7F08", dark: "#E58F09")
+        case .chatListDivider:
+            return Self.dynamicColor(light: "#E8E8E8", dark: "#202022")
+        case .chatMediaOverlay:
+            return Self.dynamicColor(light: "#0E0E0F9E", dark: "#0E0E0F9E")
+        case .chatMeta:
+            return Self.dynamicColor(light: "#6C6C70", dark: "#9F9FA5")
+        case .chatOnline:
+            return Self.dynamicColor(light: "#2FB350", dark: "#34C759")
+        case .chatReactionFill:
+            return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
+        case .chatReactionLabel:
+            return Self.dynamicColor(light: "#F9F9F9", dark: "#191919")
+        case .chatSearchMatch:
+            return Self.dynamicColor(light: "#3CD3FE61", dark: "#3CD3FE78")
+        case .chatStatusFailed:
+            return Self.dynamicColor(light: "#F75951", dark: "#F75951")
+        case .chatStatusRead:
+            return Self.dynamicColor(light: "#2FB350", dark: "#34C759")
+        case .chatStatusSent:
+            return Self.dynamicColor(light: "#6C6C70", dark: "#9F9FA5")
+        case .chatText:
+            return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
+        case .chatUnreadFill:
+            return Self.dynamicColor(light: "#0E0E0F", dark: "#FFFFFF")
+        case .chatUnreadLabel:
+            return Self.dynamicColor(light: "#ECECF1", dark: "#1C1C1D")
         case .eventAgentFee:
             return Self.dynamicColor(light: "#2B91A0", dark: "#2B91A0")
         case .eventDividends:
@@ -222,6 +294,102 @@ public extension UIColor {
 
     @nonobjc final class var grpBorderSecondary: UIColor {
         Colors.borderSecondary.uiColor
+    }
+
+    @nonobjc final class var grpChatBackground: UIColor {
+        Colors.chatBackground.uiColor
+    }
+
+    @nonobjc final class var grpChatBubbleIncoming: UIColor {
+        Colors.chatBubbleIncoming.uiColor
+    }
+
+    @nonobjc final class var grpChatBubbleOutgoing: UIColor {
+        Colors.chatBubbleOutgoing.uiColor
+    }
+
+    @nonobjc final class var grpChatBubbleStroke: UIColor {
+        Colors.chatBubbleStroke.uiColor
+    }
+
+    @nonobjc final class var grpChatDateFill: UIColor {
+        Colors.chatDateFill.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelErrorFill: UIColor {
+        Colors.chatLevelErrorFill.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelErrorIcon: UIColor {
+        Colors.chatLevelErrorIcon.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelInfoFill: UIColor {
+        Colors.chatLevelInfoFill.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelInfoIcon: UIColor {
+        Colors.chatLevelInfoIcon.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelWarningFill: UIColor {
+        Colors.chatLevelWarningFill.uiColor
+    }
+
+    @nonobjc final class var grpChatLevelWarningIcon: UIColor {
+        Colors.chatLevelWarningIcon.uiColor
+    }
+
+    @nonobjc final class var grpChatListDivider: UIColor {
+        Colors.chatListDivider.uiColor
+    }
+
+    @nonobjc final class var grpChatMediaOverlay: UIColor {
+        Colors.chatMediaOverlay.uiColor
+    }
+
+    @nonobjc final class var grpChatMeta: UIColor {
+        Colors.chatMeta.uiColor
+    }
+
+    @nonobjc final class var grpChatOnline: UIColor {
+        Colors.chatOnline.uiColor
+    }
+
+    @nonobjc final class var grpChatReactionFill: UIColor {
+        Colors.chatReactionFill.uiColor
+    }
+
+    @nonobjc final class var grpChatReactionLabel: UIColor {
+        Colors.chatReactionLabel.uiColor
+    }
+
+    @nonobjc final class var grpChatSearchMatch: UIColor {
+        Colors.chatSearchMatch.uiColor
+    }
+
+    @nonobjc final class var grpChatStatusFailed: UIColor {
+        Colors.chatStatusFailed.uiColor
+    }
+
+    @nonobjc final class var grpChatStatusRead: UIColor {
+        Colors.chatStatusRead.uiColor
+    }
+
+    @nonobjc final class var grpChatStatusSent: UIColor {
+        Colors.chatStatusSent.uiColor
+    }
+
+    @nonobjc final class var grpChatText: UIColor {
+        Colors.chatText.uiColor
+    }
+
+    @nonobjc final class var grpChatUnreadFill: UIColor {
+        Colors.chatUnreadFill.uiColor
+    }
+
+    @nonobjc final class var grpChatUnreadLabel: UIColor {
+        Colors.chatUnreadLabel.uiColor
     }
 
     @nonobjc final class var grpEventAgentFee: UIColor {
