@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_0">0dp</dimen>
+    <dimen name="spacing_2">2dp</dimen>
+    <dimen name="spacing_4">4dp</dimen>
+    <dimen name="spacing_6">6dp</dimen>
+    <dimen name="spacing_8">8dp</dimen>
+    <dimen name="spacing_10">10dp</dimen>
+    <dimen name="spacing_12">12dp</dimen>
+    <dimen name="spacing_16">16dp</dimen>
+    <dimen name="spacing_20">20dp</dimen>
+    <dimen name="spacing_24">24dp</dimen>
+    <dimen name="spacing_32">32dp</dimen>
+    <dimen name="spacing_chat_bubble_block">8dp</dimen>
+    <dimen name="spacing_chat_bubble_inline">10dp</dimen>
+    <dimen name="spacing_chat_composer_inline">10dp</dimen>
+    <dimen name="spacing_chat_date_block">4dp</dimen>
+    <dimen name="spacing_chat_date_inline">10dp</dimen>
+    <dimen name="spacing_chat_list_divider_inset">56dp</dimen>
+    <dimen name="spacing_chat_message_gap">12dp</dimen>
+    <dimen name="spacing_chat_reaction_gap">6dp</dimen>
+    <dimen name="spacing_chat_reply_indent">8dp</dimen>
+    <dimen name="spacing_list_gap">12dp</dimen>
+    <dimen name="border_radius_button">8dp</dimen>
+    <dimen name="border_radius_card">16dp</dimen>
+    <dimen name="border_radius_chat_bubble">18dp</dimen>
+    <dimen name="border_radius_chat_bubble_joined">8dp</dimen>
+    <dimen name="border_radius_chat_media">26dp</dimen>
+    <dimen name="border_radius_input">8dp</dimen>
+    <dimen name="border_radius_layout">12dp</dimen>
+    <dimen name="border_radius_pill">999dp</dimen>
+    <dimen name="border_width_default">1dp</dimen>
+    <dimen name="border_width_hairline">0.5dp</dimen>
+    <dimen name="border_width_strong">2dp</dimen>
+    <dimen name="size_button_default">32dp</dimen>
+    <dimen name="size_button_large">40dp</dimen>
+    <dimen name="size_button_mobile">50dp</dimen>
+    <dimen name="size_button_small">24dp</dimen>
+    <dimen name="size_card_height">106dp</dimen>
+    <dimen name="size_card_width">640dp</dimen>
+    <dimen name="size_chat_avatar_compact">20dp</dimen>
+    <dimen name="size_chat_avatar_header">28dp</dimen>
+    <dimen name="size_chat_avatar_list">40dp</dimen>
+    <dimen name="size_chat_avatar_message">24dp</dimen>
+    <dimen name="size_chat_composer">32dp</dimen>
+    <dimen name="size_chat_composer_large">48dp</dimen>
+    <dimen name="size_chat_composer_touch">44dp</dimen>
+    <dimen name="size_chat_header">64dp</dimen>
+    <dimen name="size_chat_header_mobile">56dp</dimen>
+    <dimen name="size_chat_level_icon">28dp</dimen>
+    <dimen name="size_chat_list_row">68dp</dimen>
+    <dimen name="size_chat_media_max">192dp</dimen>
+    <dimen name="size_chat_media_single_max">384dp</dimen>
+    <dimen name="size_chat_online_dot">12dp</dimen>
+    <dimen name="size_chat_online_dot_small">10dp</dimen>
+    <dimen name="size_chat_reaction">24dp</dimen>
+    <dimen name="size_chat_status_icon">16dp</dimen>
+    <dimen name="size_chat_unread_badge">16dp</dimen>
+    <dimen name="size_field_large">40dp</dimen>
+    <dimen name="size_icon_default">20dp</dimen>
+    <dimen name="size_icon_large">24dp</dimen>
+    <dimen name="size_icon_small">16dp</dimen>
+    <integer name="motion_duration_chat_highlight">1600</integer>
+    <integer name="motion_duration_default">240</integer>
+    <integer name="motion_duration_fast">160</integer>
+    <integer name="motion_duration_slow">320</integer>
+    <string name="motion_easing_default" translatable="false">0.2, 0, 0, 1</string>
+    <string name="motion_easing_enter" translatable="false">0, 0, 0.2, 1</string>
+    <string name="motion_easing_exit" translatable="false">0.4, 0, 1, 1</string>
+    <item name="opacity_low" type="dimen" format="float">0.38</item>
+    <item name="opacity_medium" type="dimen" format="float">0.62</item>
+</resources>
