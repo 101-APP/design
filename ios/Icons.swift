@@ -258,6 +258,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeTaskStatusTrimmed = "icon-monochrome-task-status-trimmed"
     case monochromeTaskToDo = "icon-monochrome-task-to-do"
     case monochromeTaskToDoTrimmed = "icon-monochrome-task-to-do-trimmed"
+    case monochromeTaskType = "icon-monochrome-task-type"
     case monochromeTelegram = "icon-monochrome-telegram"
     case monochromeTelegramFill = "icon-monochrome-telegram-fill"
     case monochromeTemplate = "icon-monochrome-template"
