@@ -27,13 +27,20 @@
   --size-button-small: 24px;
   --size-card-height: 106px;
   --size-card-width: 640px;
+  --size-chat-attachment-file: 120px;
+  --size-chat-attachment-preview: 40px;
+  --size-chat-attachment-tray: 52px;
   --size-chat-avatar-compact: 20px;
   --size-chat-avatar-header: 28px;
+  --size-chat-avatar-list-mobile: 60px;
   --size-chat-avatar-list: 40px;
   --size-chat-avatar-message: 24px;
   --size-chat-composer-large: 48px;
   --size-chat-composer-touch: 44px;
   --size-chat-composer: 32px;
+  --size-chat-dialog: 520px;
+  --size-chat-file-icon-touch: 48px;
+  --size-chat-file-icon: 32px;
   --size-chat-header-mobile: 56px;
   --size-chat-header: 64px;
   --size-chat-level-icon: 28px;
@@ -43,8 +50,12 @@
   --size-chat-online-dot-small: 10px;
   --size-chat-online-dot: 12px;
   --size-chat-reaction: 24px;
+  --size-chat-recording-lock-height: 96px;
+  --size-chat-recording-lock-width: 48px;
   --size-chat-status-icon: 16px;
   --size-chat-unread-badge: 16px;
+  --size-chat-voice-card: 48px;
+  --size-chat-voice-track: 32px;
   --size-field-large: 40px;
   --size-icon-default: 20px;
   --size-icon-large: 24px;
@@ -60,6 +71,8 @@
   --spacing-20: 20px;
   --spacing-24: 24px;
   --spacing-32: 32px;
+  --spacing-chat-accent-indent: 18px;
+  --spacing-chat-avatar-indent: 28px;
   --spacing-chat-bubble-block: 8px;
   --spacing-chat-bubble-inline: 10px;
   --spacing-chat-composer-inline: 10px;
@@ -146,6 +159,11 @@
   --color-chat-level-info-icon: var(--color-accent-blue);
   --color-chat-level-error-fill: #F9E3E1;
   --color-chat-level-error-icon: var(--color-status-error);
+  --color-chat-drop-overlay: #2A2A2C24;
+  --color-chat-recording-ring: #F759513D;
+  --color-chat-banner-warning-fill: #E8CB9D;
+  --color-chat-banner-warning-icon-fill: #CC7F082E;
+  --color-chat-banner-warning-icon: var(--color-status-warning);
 }
 
 :root[data-theme="dark"] {
@@ -221,6 +239,11 @@
   --color-chat-level-info-icon: var(--color-accent-blue);
   --color-chat-level-error-fill: #382221;
   --color-chat-level-error-icon: var(--color-status-error);
+  --color-chat-drop-overlay: #ECECF124;
+  --color-chat-recording-ring: #F759513D;
+  --color-chat-banner-warning-fill: #674613;
+  --color-chat-banner-warning-icon-fill: #E58F092E;
+  --color-chat-banner-warning-icon: var(--color-status-warning);
 }
 
 .text-body-medium,

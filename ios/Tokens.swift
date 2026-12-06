@@ -13,6 +13,8 @@ public enum SpacingTokens: String, CaseIterable, Equatable {
     case spacing20 = "spacing-20"
     case spacing24 = "spacing-24"
     case spacing32 = "spacing-32"
+    case chatAccentIndent = "spacing-chat-accent-indent"
+    case chatAvatarIndent = "spacing-chat-avatar-indent"
     case chatBubbleBlock = "spacing-chat-bubble-block"
     case chatBubbleInline = "spacing-chat-bubble-inline"
     case chatComposerInline = "spacing-chat-composer-inline"
@@ -41,6 +43,8 @@ public enum SpacingTokens: String, CaseIterable, Equatable {
         case .spacing20: return 20
         case .spacing24: return 24
         case .spacing32: return 32
+        case .chatAccentIndent: return 18
+        case .chatAvatarIndent: return 28
         case .chatBubbleBlock: return 8
         case .chatBubbleInline: return 10
         case .chatComposerInline: return 10
@@ -96,13 +100,20 @@ public enum SizeTokens: String, CaseIterable, Equatable {
     case buttonSmall = "size-button-small"
     case cardHeight = "size-card-height"
     case cardWidth = "size-card-width"
+    case chatAttachmentFile = "size-chat-attachment-file"
+    case chatAttachmentPreview = "size-chat-attachment-preview"
+    case chatAttachmentTray = "size-chat-attachment-tray"
     case chatAvatarCompact = "size-chat-avatar-compact"
     case chatAvatarHeader = "size-chat-avatar-header"
     case chatAvatarList = "size-chat-avatar-list"
+    case chatAvatarListMobile = "size-chat-avatar-list-mobile"
     case chatAvatarMessage = "size-chat-avatar-message"
     case chatComposer = "size-chat-composer"
     case chatComposerLarge = "size-chat-composer-large"
     case chatComposerTouch = "size-chat-composer-touch"
+    case chatDialog = "size-chat-dialog"
+    case chatFileIcon = "size-chat-file-icon"
+    case chatFileIconTouch = "size-chat-file-icon-touch"
     case chatHeader = "size-chat-header"
     case chatHeaderMobile = "size-chat-header-mobile"
     case chatLevelIcon = "size-chat-level-icon"
@@ -112,8 +123,12 @@ public enum SizeTokens: String, CaseIterable, Equatable {
     case chatOnlineDot = "size-chat-online-dot"
     case chatOnlineDotSmall = "size-chat-online-dot-small"
     case chatReaction = "size-chat-reaction"
+    case chatRecordingLockHeight = "size-chat-recording-lock-height"
+    case chatRecordingLockWidth = "size-chat-recording-lock-width"
     case chatStatusIcon = "size-chat-status-icon"
     case chatUnreadBadge = "size-chat-unread-badge"
+    case chatVoiceCard = "size-chat-voice-card"
+    case chatVoiceTrack = "size-chat-voice-track"
     case fieldLarge = "size-field-large"
     case iconDefault = "size-icon-default"
     case iconLarge = "size-icon-large"
@@ -131,13 +146,20 @@ public enum SizeTokens: String, CaseIterable, Equatable {
         case .buttonSmall: return 24
         case .cardHeight: return 106
         case .cardWidth: return 640
+        case .chatAttachmentFile: return 120
+        case .chatAttachmentPreview: return 40
+        case .chatAttachmentTray: return 52
         case .chatAvatarCompact: return 20
         case .chatAvatarHeader: return 28
         case .chatAvatarList: return 40
+        case .chatAvatarListMobile: return 60
         case .chatAvatarMessage: return 24
         case .chatComposer: return 32
         case .chatComposerLarge: return 48
         case .chatComposerTouch: return 44
+        case .chatDialog: return 520
+        case .chatFileIcon: return 32
+        case .chatFileIconTouch: return 48
         case .chatHeader: return 64
         case .chatHeaderMobile: return 56
         case .chatLevelIcon: return 28
@@ -147,8 +169,12 @@ public enum SizeTokens: String, CaseIterable, Equatable {
         case .chatOnlineDot: return 12
         case .chatOnlineDotSmall: return 10
         case .chatReaction: return 24
+        case .chatRecordingLockHeight: return 96
+        case .chatRecordingLockWidth: return 48
         case .chatStatusIcon: return 16
         case .chatUnreadBadge: return 16
+        case .chatVoiceCard: return 48
+        case .chatVoiceTrack: return 32
         case .fieldLarge: return 40
         case .iconDefault: return 20
         case .iconLarge: return 24

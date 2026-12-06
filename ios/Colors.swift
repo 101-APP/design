@@ -10,10 +10,14 @@ public enum Colors: String, CaseIterable, Equatable {
     case borderPrimary = "color-border-primary"
     case borderSecondary = "color-border-secondary"
     case chatBackground = "color-chat-background"
+    case chatBannerWarningFill = "color-chat-banner-warning-fill"
+    case chatBannerWarningIcon = "color-chat-banner-warning-icon"
+    case chatBannerWarningIconFill = "color-chat-banner-warning-icon-fill"
     case chatBubbleIncoming = "color-chat-bubble-incoming"
     case chatBubbleOutgoing = "color-chat-bubble-outgoing"
     case chatBubbleStroke = "color-chat-bubble-stroke"
     case chatDateFill = "color-chat-date-fill"
+    case chatDropOverlay = "color-chat-drop-overlay"
     case chatLevelErrorFill = "color-chat-level-error-fill"
     case chatLevelErrorIcon = "color-chat-level-error-icon"
     case chatLevelInfoFill = "color-chat-level-info-fill"
@@ -26,6 +30,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case chatOnline = "color-chat-online"
     case chatReactionFill = "color-chat-reaction-fill"
     case chatReactionLabel = "color-chat-reaction-label"
+    case chatRecordingRing = "color-chat-recording-ring"
     case chatSearchMatch = "color-chat-search-match"
     case chatStatusFailed = "color-chat-status-failed"
     case chatStatusRead = "color-chat-status-read"
@@ -96,6 +101,12 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#E8E8E8", dark: "#202022")
         case .chatBackground:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#101010")
+        case .chatBannerWarningFill:
+            return Self.dynamicColor(light: "#E8CB9D", dark: "#674613")
+        case .chatBannerWarningIcon:
+            return Self.dynamicColor(light: "#CC7F08", dark: "#E58F09")
+        case .chatBannerWarningIconFill:
+            return Self.dynamicColor(light: "#CC7F082E", dark: "#E58F092E")
         case .chatBubbleIncoming:
             return Self.dynamicColor(light: "#F9F9F9", dark: "#191919")
         case .chatBubbleOutgoing:
@@ -104,6 +115,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#0000000D", dark: "#FFFFFF05")
         case .chatDateFill:
             return Self.dynamicColor(light: "#FFFFFF80", dark: "#32323280")
+        case .chatDropOverlay:
+            return Self.dynamicColor(light: "#2A2A2C24", dark: "#ECECF124")
         case .chatLevelErrorFill:
             return Self.dynamicColor(light: "#F9E3E1", dark: "#382221")
         case .chatLevelErrorIcon:
@@ -128,6 +141,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
         case .chatReactionLabel:
             return Self.dynamicColor(light: "#F9F9F9", dark: "#191919")
+        case .chatRecordingRing:
+            return Self.dynamicColor(light: "#F759513D", dark: "#F759513D")
         case .chatSearchMatch:
             return Self.dynamicColor(light: "#3CD3FE61", dark: "#3CD3FE78")
         case .chatStatusFailed:
@@ -300,6 +315,18 @@ public extension UIColor {
         Colors.chatBackground.uiColor
     }
 
+    @nonobjc final class var grpChatBannerWarningFill: UIColor {
+        Colors.chatBannerWarningFill.uiColor
+    }
+
+    @nonobjc final class var grpChatBannerWarningIcon: UIColor {
+        Colors.chatBannerWarningIcon.uiColor
+    }
+
+    @nonobjc final class var grpChatBannerWarningIconFill: UIColor {
+        Colors.chatBannerWarningIconFill.uiColor
+    }
+
     @nonobjc final class var grpChatBubbleIncoming: UIColor {
         Colors.chatBubbleIncoming.uiColor
     }
@@ -314,6 +341,10 @@ public extension UIColor {
 
     @nonobjc final class var grpChatDateFill: UIColor {
         Colors.chatDateFill.uiColor
+    }
+
+    @nonobjc final class var grpChatDropOverlay: UIColor {
+        Colors.chatDropOverlay.uiColor
     }
 
     @nonobjc final class var grpChatLevelErrorFill: UIColor {
@@ -362,6 +393,10 @@ public extension UIColor {
 
     @nonobjc final class var grpChatReactionLabel: UIColor {
         Colors.chatReactionLabel.uiColor
+    }
+
+    @nonobjc final class var grpChatRecordingRing: UIColor {
+        Colors.chatRecordingRing.uiColor
     }
 
     @nonobjc final class var grpChatSearchMatch: UIColor {

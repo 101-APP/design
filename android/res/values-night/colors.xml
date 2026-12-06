@@ -7,10 +7,14 @@
     <color name="color_border_primary">#343438</color>
     <color name="color_border_secondary">#202022</color>
     <color name="color_chat_background">#101010</color>
+    <color name="color_chat_banner_warning_fill">#674613</color>
+    <color name="color_chat_banner_warning_icon">#E58F09</color>
+    <color name="color_chat_banner_warning_icon_fill">#2EE58F09</color>
     <color name="color_chat_bubble_incoming">#191919</color>
     <color name="color_chat_bubble_outgoing">#323232</color>
     <color name="color_chat_bubble_stroke">#05FFFFFF</color>
     <color name="color_chat_date_fill">#80323232</color>
+    <color name="color_chat_drop_overlay">#24ECECF1</color>
     <color name="color_chat_level_error_fill">#382221</color>
     <color name="color_chat_level_error_icon">#F75951</color>
     <color name="color_chat_level_info_fill">#162A39</color>
@@ -23,6 +27,7 @@
     <color name="color_chat_online">#34C759</color>
     <color name="color_chat_reaction_fill">#ECECF1</color>
     <color name="color_chat_reaction_label">#191919</color>
+    <color name="color_chat_recording_ring">#3DF75951</color>
     <color name="color_chat_search_match">#783CD3FE</color>
     <color name="color_chat_status_failed">#F75951</color>
     <color name="color_chat_status_read">#34C759</color>
