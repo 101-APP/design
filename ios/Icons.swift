@@ -50,6 +50,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeChangelog = "icon-monochrome-changelog"
     case monochromeChartGantt = "icon-monochrome-chart-gantt"
     case monochromeChat = "icon-monochrome-chat"
+    case monochromeChatFill = "icon-monochrome-chat-fill"
     case monochromeCheckboxCircleMixedFill = "icon-monochrome-checkbox-circle-mixed-fill"
     case monochromeCheckboxCircleSelected = "icon-monochrome-checkbox-circle-selected"
     case monochromeCheckboxCircleSelectedFill = "icon-monochrome-checkbox-circle-selected-fill"
