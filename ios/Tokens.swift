@@ -152,7 +152,7 @@ public enum SizeTokens: String, CaseIterable, Equatable {
         case .chatAvatarCompact: return 20
         case .chatAvatarHeader: return 28
         case .chatAvatarList: return 40
-        case .chatAvatarListMobile: return 60
+        case .chatAvatarListMobile: return 48
         case .chatAvatarMessage: return 24
         case .chatComposer: return 32
         case .chatComposerLarge: return 48
@@ -163,7 +163,7 @@ public enum SizeTokens: String, CaseIterable, Equatable {
         case .chatHeader: return 64
         case .chatHeaderMobile: return 56
         case .chatLevelIcon: return 28
-        case .chatListRow: return 68
+        case .chatListRow: return 64
         case .chatMediaMax: return 192
         case .chatMediaSingleMax: return 384
         case .chatOnlineDot: return 12

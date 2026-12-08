@@ -32,7 +32,7 @@
   --size-chat-attachment-tray: 52px;
   --size-chat-avatar-compact: 20px;
   --size-chat-avatar-header: 28px;
-  --size-chat-avatar-list-mobile: 60px;
+  --size-chat-avatar-list-mobile: 48px;
   --size-chat-avatar-list: 40px;
   --size-chat-avatar-message: 24px;
   --size-chat-composer-large: 48px;
@@ -44,7 +44,7 @@
   --size-chat-header-mobile: 56px;
   --size-chat-header: 64px;
   --size-chat-level-icon: 28px;
-  --size-chat-list-row: 68px;
+  --size-chat-list-row: 64px;
   --size-chat-media-max: 192px;
   --size-chat-media-single-max: 384px;
   --size-chat-online-dot-small: 10px;

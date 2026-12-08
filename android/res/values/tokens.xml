@@ -46,7 +46,7 @@
     <dimen name="size_chat_avatar_compact">20dp</dimen>
     <dimen name="size_chat_avatar_header">28dp</dimen>
     <dimen name="size_chat_avatar_list">40dp</dimen>
-    <dimen name="size_chat_avatar_list_mobile">60dp</dimen>
+    <dimen name="size_chat_avatar_list_mobile">48dp</dimen>
     <dimen name="size_chat_avatar_message">24dp</dimen>
     <dimen name="size_chat_composer">32dp</dimen>
     <dimen name="size_chat_composer_large">48dp</dimen>
@@ -57,7 +57,7 @@
     <dimen name="size_chat_header">64dp</dimen>
     <dimen name="size_chat_header_mobile">56dp</dimen>
     <dimen name="size_chat_level_icon">28dp</dimen>
-    <dimen name="size_chat_list_row">68dp</dimen>
+    <dimen name="size_chat_list_row">64dp</dimen>
     <dimen name="size_chat_media_max">192dp</dimen>
     <dimen name="size_chat_media_single_max">384dp</dimen>
     <dimen name="size_chat_online_dot">12dp</dimen>
