@@ -166,6 +166,8 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeMinusCircleFill = "icon-monochrome-minus-circle-fill"
     case monochromeMonth = "icon-monochrome-month"
     case monochromeMore = "icon-monochrome-more"
+    case monochromeMoreGrid = "icon-monochrome-more-grid"
+    case monochromeMoreGridFill = "icon-monochrome-more-grid-fill"
     case monochromeNickname = "icon-monochrome-nickname"
     case monochromeNotifications = "icon-monochrome-notifications"
     case monochromeNotificationsFill = "icon-monochrome-notifications-fill"
