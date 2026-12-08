@@ -81,6 +81,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeCopyPasteUp = "icon-monochrome-copy-paste-up"
     case monochromeCrown = "icon-monochrome-crown"
     case monochromeCube = "icon-monochrome-cube"
+    case monochromeCubeFill = "icon-monochrome-cube-fill"
     case monochromeCustomer = "icon-monochrome-customer"
     case monochromeCut = "icon-monochrome-cut"
     case monochromeDark = "icon-monochrome-dark"
