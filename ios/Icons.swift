@@ -25,6 +25,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeArchiveRemove = "icon-monochrome-archive-remove"
     case monochromeArrowDown = "icon-monochrome-arrow-down"
     case monochromeArrowLeft = "icon-monochrome-arrow-left"
+    case monochromeArrowLeftRight = "icon-monochrome-arrow-left-right"
     case monochromeArrowRight = "icon-monochrome-arrow-right"
     case monochromeArrowTurnDownRight = "icon-monochrome-arrow-turn-down-right"
     case monochromeArrowTurnLeftDown = "icon-monochrome-arrow-turn-left-down"
