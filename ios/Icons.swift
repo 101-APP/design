@@ -188,6 +188,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromePauseFill = "icon-monochrome-pause-fill"
     case monochromePercent = "icon-monochrome-percent"
     case monochromePhone = "icon-monochrome-phone"
+    case monochromePhoneDialpad = "icon-monochrome-phone-dialpad"
     case monochromePhoneForward = "icon-monochrome-phone-forward"
     case monochromePhoneIncoming = "icon-monochrome-phone-incoming"
     case monochromePhoneKeypad = "icon-monochrome-phone-keypad"
