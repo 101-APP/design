@@ -48,6 +48,8 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeCardFill = "icon-monochrome-card-fill"
     case monochromeCardFillTrimmed = "icon-monochrome-card-fill-trimmed"
     case monochromeCardStackAdd = "icon-monochrome-card-stack-add"
+    case monochromeCellularBars = "icon-monochrome-cellular-bars"
+    case monochromeCellularBarsLow = "icon-monochrome-cellular-bars-low"
     case monochromeChangelog = "icon-monochrome-changelog"
     case monochromeChartGantt = "icon-monochrome-chart-gantt"
     case monochromeChat = "icon-monochrome-chat"
