@@ -244,6 +244,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeShareAndroid = "icon-monochrome-share-android"
     case monochromeShareIos = "icon-monochrome-share-ios"
     case monochromeShares = "icon-monochrome-shares"
+    case monochromeShield = "icon-monochrome-shield"
     case monochromeShow = "icon-monochrome-show"
     case monochromeShowDeleted = "icon-monochrome-show-deleted"
     case monochromeShowTrimmed = "icon-monochrome-show-trimmed"
