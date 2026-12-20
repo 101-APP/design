@@ -72,6 +72,7 @@
     <color name="color_surface_2">#222222</color>
     <color name="color_surface_3">#323232</color>
     <color name="color_surface_inverse">#CCFFFFFF</color>
+    <color name="color_surface_modal">#191919</color>
     <color name="color_text_primary">#ECECF1</color>
     <color name="color_text_quaternary">#303034</color>
     <color name="color_text_secondary">#9F9FA5</color>

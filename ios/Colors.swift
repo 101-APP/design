@@ -75,6 +75,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case surface2 = "color-surface-2"
     case surface3 = "color-surface-3"
     case surfaceInverse = "color-surface-inverse"
+    case surfaceModal = "color-surface-modal"
     case textPrimary = "color-text-primary"
     case textQuaternary = "color-text-quaternary"
     case textSecondary = "color-text-secondary"
@@ -231,6 +232,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#FFFFFF", dark: "#323232")
         case .surfaceInverse:
             return Self.dynamicColor(light: "#000000CC", dark: "#FFFFFFCC")
+        case .surfaceModal:
+            return Self.dynamicColor(light: "#EFEFEF", dark: "#191919")
         case .textPrimary:
             return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
         case .textQuaternary:
@@ -573,6 +576,10 @@ public extension UIColor {
 
     @nonobjc final class var grpSurfaceInverse: UIColor {
         Colors.surfaceInverse.uiColor
+    }
+
+    @nonobjc final class var grpSurfaceModal: UIColor {
+        Colors.surfaceModal.uiColor
     }
 
     @nonobjc final class var grpTextPrimary: UIColor {

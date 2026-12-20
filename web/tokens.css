@@ -130,6 +130,7 @@
   --color-surface-2: #FFFFFF;
   --color-surface-3: #FFFFFF;
   --color-surface-inverse: #000000CC;
+  --color-surface-modal: #EFEFEF;
   --color-text-primary: #2A2A2C;
   --color-text-quaternary: #DEDEE5;
   --color-text-secondary: #6C6C70;
@@ -210,6 +211,7 @@
   --color-surface-2: #222222;
   --color-surface-3: #323232;
   --color-surface-inverse: #FFFFFFCC;
+  --color-surface-modal: #191919;
   --color-text-primary: #ECECF1;
   --color-text-quaternary: #303034;
   --color-text-secondary: #9F9FA5;
