@@ -76,6 +76,13 @@ public enum Colors: String, CaseIterable, Equatable {
     case surface3 = "color-surface-3"
     case surfaceInverse = "color-surface-inverse"
     case surfaceModal = "color-surface-modal"
+    case taskThemeBlue = "color-task-theme-blue"
+    case taskThemeBrown = "color-task-theme-brown"
+    case taskThemeGreen = "color-task-theme-green"
+    case taskThemePink = "color-task-theme-pink"
+    case taskThemeTeal = "color-task-theme-teal"
+    case taskThemeViolet = "color-task-theme-violet"
+    case taskThemeYellow = "color-task-theme-yellow"
     case textPrimary = "color-text-primary"
     case textQuaternary = "color-text-quaternary"
     case textSecondary = "color-text-secondary"
@@ -234,6 +241,20 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#000000CC", dark: "#FFFFFFCC")
         case .surfaceModal:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#191919")
+        case .taskThemeBlue:
+            return Self.dynamicColor(light: "#79B1F9", dark: "#124A89")
+        case .taskThemeBrown:
+            return Self.dynamicColor(light: "#F0C3A0", dark: "#88603F")
+        case .taskThemeGreen:
+            return Self.dynamicColor(light: "#79CA8B", dark: "#08672E")
+        case .taskThemePink:
+            return Self.dynamicColor(light: "#F59AC6", dark: "#95446E")
+        case .taskThemeTeal:
+            return Self.dynamicColor(light: "#65F1F0", dark: "#005D5D")
+        case .taskThemeViolet:
+            return Self.dynamicColor(light: "#CDB2FF", dark: "#6C4E9A")
+        case .taskThemeYellow:
+            return Self.dynamicColor(light: "#BDAD4B", dark: "#4D4300")
         case .textPrimary:
             return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
         case .textQuaternary:
@@ -580,6 +601,34 @@ public extension UIColor {
 
     @nonobjc final class var grpSurfaceModal: UIColor {
         Colors.surfaceModal.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeBlue: UIColor {
+        Colors.taskThemeBlue.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeBrown: UIColor {
+        Colors.taskThemeBrown.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeGreen: UIColor {
+        Colors.taskThemeGreen.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemePink: UIColor {
+        Colors.taskThemePink.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeTeal: UIColor {
+        Colors.taskThemeTeal.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeViolet: UIColor {
+        Colors.taskThemeViolet.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeYellow: UIColor {
+        Colors.taskThemeYellow.uiColor
     }
 
     @nonobjc final class var grpTextPrimary: UIColor {

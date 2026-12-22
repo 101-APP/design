@@ -73,6 +73,13 @@
     <color name="color_surface_3">#323232</color>
     <color name="color_surface_inverse">#CCFFFFFF</color>
     <color name="color_surface_modal">#191919</color>
+    <color name="color_task_theme_blue">#124A89</color>
+    <color name="color_task_theme_brown">#88603F</color>
+    <color name="color_task_theme_green">#08672E</color>
+    <color name="color_task_theme_pink">#95446E</color>
+    <color name="color_task_theme_teal">#005D5D</color>
+    <color name="color_task_theme_violet">#6C4E9A</color>
+    <color name="color_task_theme_yellow">#4D4300</color>
     <color name="color_text_primary">#ECECF1</color>
     <color name="color_text_quaternary">#303034</color>
     <color name="color_text_secondary">#9F9FA5</color>
