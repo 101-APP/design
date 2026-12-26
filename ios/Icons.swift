@@ -215,6 +215,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromePlusCircle = "icon-monochrome-plus-circle"
     case monochromePlusCircleFill = "icon-monochrome-plus-circle-fill"
     case monochromePolicy = "icon-monochrome-policy"
+    case monochromePositionHandwritten = "icon-monochrome-position-handwritten"
     case monochromePositionManual = "icon-monochrome-position-manual"
     case monochromePrelead = "icon-monochrome-prelead"
     case monochromePricelist = "icon-monochrome-pricelist"
