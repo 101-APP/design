@@ -112,6 +112,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeDublicate = "icon-monochrome-dublicate"
     case monochromeEcho = "icon-monochrome-echo"
     case monochromeEdit = "icon-monochrome-edit"
+    case monochromeEditOff = "icon-monochrome-edit-off"
     case monochromeEditSlider = "icon-monochrome-edit-slider"
     case monochromeEditTrimmed = "icon-monochrome-edit-trimmed"
     case monochromeEducation = "icon-monochrome-education"
