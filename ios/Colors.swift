@@ -9,7 +9,6 @@ public enum Colors: String, CaseIterable, Equatable {
     case amountPositive = "color-amount-positive"
     case borderPrimary = "color-border-primary"
     case borderSecondary = "color-border-secondary"
-    case borderTooltip = "color-border-tooltip"
     case chatBackground = "color-chat-background"
     case chatBannerWarningFill = "color-chat-banner-warning-fill"
     case chatBannerWarningIcon = "color-chat-banner-warning-icon"
@@ -89,6 +88,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case textQuaternary = "color-text-quaternary"
     case textSecondary = "color-text-secondary"
     case textTertiary = "color-text-tertiary"
+    case textTooltip = "color-text-tooltip"
     case toast = "color-toast"
 
     public var colorName: String {
@@ -109,8 +109,6 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#E8E8E8", dark: "#343438")
         case .borderSecondary:
             return Self.dynamicColor(light: "#E8E8E8", dark: "#202022")
-        case .borderTooltip:
-            return Self.dynamicColor(light: "#FFFFFF21", dark: "#FFFFFF21")
         case .chatBackground:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#101010")
         case .chatBannerWarningFill:
@@ -246,7 +244,7 @@ public enum Colors: String, CaseIterable, Equatable {
         case .surfaceModal:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#191919")
         case .surfaceTooltip:
-            return Self.dynamicColor(light: "#0E0E0F", dark: "#4B4B4B")
+            return Self.dynamicColor(light: "#0E0E0F", dark: "#CFCFCF")
         case .taskThemeBlue:
             return Self.dynamicColor(light: "#79B1F9", dark: "#124A89")
         case .taskThemeBrown:
@@ -269,6 +267,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#6C6C70", dark: "#9F9FA5")
         case .textTertiary:
             return Self.dynamicColor(light: "#BBBBC1", dark: "#5A5A5F")
+        case .textTooltip:
+            return Self.dynamicColor(light: "#FFFFFF", dark: "#0E0E0F")
         case .toast:
             return Self.dynamicColor(light: "#000000CC", dark: "#000000CC")
         }
@@ -339,10 +339,6 @@ public extension UIColor {
 
     @nonobjc final class var grpBorderSecondary: UIColor {
         Colors.borderSecondary.uiColor
-    }
-
-    @nonobjc final class var grpBorderTooltip: UIColor {
-        Colors.borderTooltip.uiColor
     }
 
     @nonobjc final class var grpChatBackground: UIColor {
@@ -659,6 +655,10 @@ public extension UIColor {
 
     @nonobjc final class var grpTextTertiary: UIColor {
         Colors.textTertiary.uiColor
+    }
+
+    @nonobjc final class var grpTextTooltip: UIColor {
+        Colors.textTooltip.uiColor
     }
 
     @nonobjc final class var grpToast: UIColor {
