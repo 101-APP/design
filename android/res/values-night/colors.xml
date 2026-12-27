@@ -85,6 +85,5 @@
     <color name="color_text_quaternary">#303034</color>
     <color name="color_text_secondary">#9F9FA5</color>
     <color name="color_text_tertiary">#5A5A5F</color>
-    <color name="color_text_tooltip">#0E0E0F</color>
     <color name="color_toast">#CC000000</color>
 </resources>

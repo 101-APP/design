@@ -88,7 +88,6 @@ public enum Colors: String, CaseIterable, Equatable {
     case textQuaternary = "color-text-quaternary"
     case textSecondary = "color-text-secondary"
     case textTertiary = "color-text-tertiary"
-    case textTooltip = "color-text-tooltip"
     case toast = "color-toast"
 
     public var colorName: String {
@@ -267,8 +266,6 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#6C6C70", dark: "#9F9FA5")
         case .textTertiary:
             return Self.dynamicColor(light: "#BBBBC1", dark: "#5A5A5F")
-        case .textTooltip:
-            return Self.dynamicColor(light: "#FFFFFF", dark: "#0E0E0F")
         case .toast:
             return Self.dynamicColor(light: "#000000CC", dark: "#000000CC")
         }
@@ -655,10 +652,6 @@ public extension UIColor {
 
     @nonobjc final class var grpTextTertiary: UIColor {
         Colors.textTertiary.uiColor
-    }
-
-    @nonobjc final class var grpTextTooltip: UIColor {
-        Colors.textTooltip.uiColor
     }
 
     @nonobjc final class var grpToast: UIColor {
