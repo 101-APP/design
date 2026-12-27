@@ -6,6 +6,7 @@
     <color name="color_amount_positive">#00A530</color>
     <color name="color_border_primary">#343438</color>
     <color name="color_border_secondary">#202022</color>
+    <color name="color_border_tooltip">#21FFFFFF</color>
     <color name="color_chat_background">#101010</color>
     <color name="color_chat_banner_warning_fill">#674613</color>
     <color name="color_chat_banner_warning_icon">#E58F09</color>
@@ -73,6 +74,7 @@
     <color name="color_surface_3">#323232</color>
     <color name="color_surface_inverse">#CCFFFFFF</color>
     <color name="color_surface_modal">#191919</color>
+    <color name="color_surface_tooltip">#4B4B4B</color>
     <color name="color_task_theme_blue">#124A89</color>
     <color name="color_task_theme_brown">#88603F</color>
     <color name="color_task_theme_green">#08672E</color>

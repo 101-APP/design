@@ -9,6 +9,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case amountPositive = "color-amount-positive"
     case borderPrimary = "color-border-primary"
     case borderSecondary = "color-border-secondary"
+    case borderTooltip = "color-border-tooltip"
     case chatBackground = "color-chat-background"
     case chatBannerWarningFill = "color-chat-banner-warning-fill"
     case chatBannerWarningIcon = "color-chat-banner-warning-icon"
@@ -76,6 +77,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case surface3 = "color-surface-3"
     case surfaceInverse = "color-surface-inverse"
     case surfaceModal = "color-surface-modal"
+    case surfaceTooltip = "color-surface-tooltip"
     case taskThemeBlue = "color-task-theme-blue"
     case taskThemeBrown = "color-task-theme-brown"
     case taskThemeGreen = "color-task-theme-green"
@@ -107,6 +109,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#E8E8E8", dark: "#343438")
         case .borderSecondary:
             return Self.dynamicColor(light: "#E8E8E8", dark: "#202022")
+        case .borderTooltip:
+            return Self.dynamicColor(light: "#FFFFFF21", dark: "#FFFFFF21")
         case .chatBackground:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#101010")
         case .chatBannerWarningFill:
@@ -241,6 +245,8 @@ public enum Colors: String, CaseIterable, Equatable {
             return Self.dynamicColor(light: "#000000CC", dark: "#FFFFFFCC")
         case .surfaceModal:
             return Self.dynamicColor(light: "#EFEFEF", dark: "#191919")
+        case .surfaceTooltip:
+            return Self.dynamicColor(light: "#0E0E0F", dark: "#4B4B4B")
         case .taskThemeBlue:
             return Self.dynamicColor(light: "#79B1F9", dark: "#124A89")
         case .taskThemeBrown:
@@ -333,6 +339,10 @@ public extension UIColor {
 
     @nonobjc final class var grpBorderSecondary: UIColor {
         Colors.borderSecondary.uiColor
+    }
+
+    @nonobjc final class var grpBorderTooltip: UIColor {
+        Colors.borderTooltip.uiColor
     }
 
     @nonobjc final class var grpChatBackground: UIColor {
@@ -601,6 +611,10 @@ public extension UIColor {
 
     @nonobjc final class var grpSurfaceModal: UIColor {
         Colors.surfaceModal.uiColor
+    }
+
+    @nonobjc final class var grpSurfaceTooltip: UIColor {
+        Colors.surfaceTooltip.uiColor
     }
 
     @nonobjc final class var grpTaskThemeBlue: UIColor {
