@@ -81,6 +81,7 @@ public enum Colors: String, CaseIterable, Equatable {
     case taskThemeBrown = "color-task-theme-brown"
     case taskThemeGreen = "color-task-theme-green"
     case taskThemePink = "color-task-theme-pink"
+    case taskThemeRed = "color-task-theme-red"
     case taskThemeTeal = "color-task-theme-teal"
     case taskThemeViolet = "color-task-theme-violet"
     case taskThemeYellow = "color-task-theme-yellow"
@@ -245,19 +246,21 @@ public enum Colors: String, CaseIterable, Equatable {
         case .surfaceTooltip:
             return Self.dynamicColor(light: "#0E0E0F", dark: "#CFCFCF")
         case .taskThemeBlue:
-            return Self.dynamicColor(light: "#79B1F9", dark: "#124A89")
+            return Self.dynamicColor(light: "#94BFF8", dark: "#124A89")
         case .taskThemeBrown:
-            return Self.dynamicColor(light: "#F0C3A0", dark: "#88603F")
+            return Self.dynamicColor(light: "#F8BC7C", dark: "#7E5A41")
         case .taskThemeGreen:
-            return Self.dynamicColor(light: "#79CA8B", dark: "#08672E")
+            return Self.dynamicColor(light: "#ADE1A9", dark: "#08672E")
         case .taskThemePink:
-            return Self.dynamicColor(light: "#F59AC6", dark: "#95446E")
+            return Self.dynamicColor(light: "#E1A0CB", dark: "#95446E")
+        case .taskThemeRed:
+            return Self.dynamicColor(light: "#FDA298", dark: "#9A3135")
         case .taskThemeTeal:
-            return Self.dynamicColor(light: "#65F1F0", dark: "#005D5D")
+            return Self.dynamicColor(light: "#88DADD", dark: "#005D5D")
         case .taskThemeViolet:
-            return Self.dynamicColor(light: "#CDB2FF", dark: "#6C4E9A")
+            return Self.dynamicColor(light: "#B39FF2", dark: "#6C4E9A")
         case .taskThemeYellow:
-            return Self.dynamicColor(light: "#BDAD4B", dark: "#4D4300")
+            return Self.dynamicColor(light: "#F3DE82", dark: "#4D4300")
         case .textPrimary:
             return Self.dynamicColor(light: "#2A2A2C", dark: "#ECECF1")
         case .textQuaternary:
@@ -624,6 +627,10 @@ public extension UIColor {
 
     @nonobjc final class var grpTaskThemePink: UIColor {
         Colors.taskThemePink.uiColor
+    }
+
+    @nonobjc final class var grpTaskThemeRed: UIColor {
+        Colors.taskThemeRed.uiColor
     }
 
     @nonobjc final class var grpTaskThemeTeal: UIColor {
