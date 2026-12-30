@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: design-tokens-release
+  group: design-tokens-release-cloud
   cancel-in-progress: false
 
 jobs:
