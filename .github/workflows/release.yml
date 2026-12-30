@@ -16,14 +16,14 @@ permissions:
   contents: read
 
 concurrency:
-  group: design-tokens-release-cloud
+  group: design-tokens-release
   cancel-in-progress: false
 
 jobs:
   release:
     if: github.ref == 'refs/heads/main'
     name: Release all platforms and pack @101app/design-tokens-web
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, design-build]
     timeout-minutes: 30
     permissions:
       contents: write
