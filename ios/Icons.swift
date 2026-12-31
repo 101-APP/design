@@ -76,6 +76,7 @@ public enum Icons: String, CaseIterable, Equatable {
     case monochromeClockTrimmed = "icon-monochrome-clock-trimmed"
     case monochromeClose = "icon-monochrome-close"
     case monochromeCloseCircle = "icon-monochrome-close-circle"
+    case monochromeCloudStorage = "icon-monochrome-cloud-storage"
     case monochromeCollapse = "icon-monochrome-collapse"
     case monochromeComment = "icon-monochrome-comment"
     case monochromeContractor = "icon-monochrome-contractor"
